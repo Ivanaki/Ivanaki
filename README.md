@@ -48,12 +48,10 @@
 
 <table role="presentation">
 <tr>
-<td width="50%" valign="top"><strong>Перевод рядом</strong><br>Перевод выделенного текста в PDF прямо в той же вкладке.</td>
-<td width="50%" valign="top"><strong>Яндекс Календарь+</strong><br>Импорт <code>.ics</code> и автоперенос незавершённых задач.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Эфир</strong><br>Запись встреч в Контур.Толке по расписанию с сохранением в MP4.</td>
-<td width="50%" valign="top"><strong>Боковая панель Chrome</strong><br>Вопросы по открытому PDF в ChatGPT и Режиме ИИ Google.</td>
+<td width="25%" valign="top"><strong>Перевод рядом</strong><br>Перевод выделенного текста в PDF без смены вкладки.</td>
+<td width="25%" valign="top"><strong>Яндекс Календарь+</strong><br>Импорт <code>.ics</code> и автоперенос незавершённых задач.</td>
+<td width="25%" valign="top"><strong>Эфир</strong><br>Запись встреч в Контур.Толке по расписанию с сохранением в MP4.</td>
+<td width="25%" valign="top"><strong>Боковая панель Chrome</strong><br>Вопросы по открытому PDF в ChatGPT и Режиме ИИ Google.</td>
 </tr>
 </table>
 

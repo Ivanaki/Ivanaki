@@ -48,12 +48,10 @@ I build web apps, APIs and Telegram bots. My projects include expense tracking, 
 
 <table role="presentation">
 <tr>
-<td width="50%" valign="top"><strong>Translate in Place</strong><br>Translates selected text from a PDF in the same tab.</td>
-<td width="50%" valign="top"><strong>Yandex Calendar+</strong><br>Imports <code>.ics</code> files and rolls unfinished tasks forward.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>Air</strong><br>Records scheduled Kontur.Talk meetings and saves them as MP4.</td>
-<td width="50%" valign="top"><strong>Chrome side panel</strong><br>Ask about an open PDF in ChatGPT or Google AI Mode.</td>
+<td width="25%" valign="top"><strong>Translate in Place</strong><br>Translates selected text from a PDF in the same tab.</td>
+<td width="25%" valign="top"><strong>Yandex Calendar+</strong><br>Imports <code>.ics</code> files and rolls unfinished tasks forward.</td>
+<td width="25%" valign="top"><strong>Air</strong><br>Records scheduled Kontur.Talk meetings and saves them as MP4.</td>
+<td width="25%" valign="top"><strong>Chrome side panel</strong><br>Ask about an open PDF in ChatGPT or Google AI Mode.</td>
 </tr>
 </table>
 
