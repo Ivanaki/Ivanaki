@@ -14,17 +14,13 @@
 <a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Демо «Честный месяц» показывает, как из общего счёта на 8 000 ₽ выделяется личный расход" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/CU_Hack">Честный месяц</a></h3>
 <p>Telegram-бот и Mini App для личных финансов. Импортирует выписки, распознаёт чеки и отделяет траты от переводов между своими счетами.</p>
-<p><strong>1-е место на CU@Hack · прототип за 6 часов</strong></p>
-<p><code>Python</code> <code>FastAPI</code> <code>aiogram</code> <code>SQLAlchemy</code></p>
-<p><a href="https://t.me/ICEQ_cu_hackBot">Открыть бота</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/honest-month-demo.gif">GIF крупнее</a></p>
+<p><a href="https://t.me/ICEQ_cu_hackBot">Открыть бота</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Демо Ozon Fresh показывает выбор бюджета, пожелания и готовое меню на пять дней" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/Ozon_fresh">Рацион на неделю · Ozon Fresh</a></h3>
 <p>Прототип подбирает готовые блюда на пять дней с учётом бюджета, калорийности и пищевых ограничений. Сервер сверяет меню с каталогом.</p>
-<p><strong><a href="https://github.com/Ivanaki/Ozon_fresh/blob/main/AGENTS.md#контрольный-прогон-24-ноября-2026">2,11 с</a> до первой карточки по медиане</strong></p>
-<p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Zod</code> <code>DeepSeek</code></p>
-<p><a href="https://191.101.210.166/">Открыть демо</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/ozon-fresh-demo.gif">GIF крупнее</a></p>
+<p><a href="https://191.101.210.166/">Открыть демо</a></p>
 </td>
 </tr>
 <tr>
@@ -32,20 +28,21 @@
 <img src="assets/ourtown-overview.webp" alt="Схема OurTown. Игра Unity WebGL запускается из React, а прогресс сохраняется через ASP.NET Core в PostgreSQL." width="100%">
 <h3>OurTown · онбординг в игре</h3>
 <p>Платформа, где новые сотрудники проходят адаптацию в игре. Unity WebGL встроен в веб-приложение с ролевым доступом и серверным сохранением прогресса.</p>
-<p><strong>Kanpeki Consulting, ОАЭ · заказчик принял продукт</strong></p>
-<p><code>Unity</code> <code>C#</code> <code>React</code> <code>ASP.NET Core</code> <code>PostgreSQL</code></p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/internship-survey-preview.webp" alt="Дашборд обратной связи на учебных данных. Видны изменения оценок и комментарии стажёра." width="100%">
 <h3>Код стажировки</h3>
 <p>Сопоставляет анкеты стажёров и наставников, находит расхождения и выгружает результаты в Excel с указанием ячеек-источников.</p>
-<p><strong>Финал чемпионата МГТС «Код города»</strong></p>
-<p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>openpyxl</code></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Геймплей Paws &amp; Parcels. Фургон едет по городу." width="42%"></a>
+<h3><a href="https://github.com/Ivanaki/Paws-Parcels">Paws &amp; Parcels</a></h3>
+<p>3D-игра про доставку с квестами, физикой грузов и сохранениями. <a href="https://github.com/Ivanaki/Paws-Parcels#inside-the-code">Обзор кода</a></p>
 </td>
 </tr>
 </table>
-
-**[Paws &amp; Parcels](https://github.com/Ivanaki/Paws-Parcels)** · 3D-игра про доставку с квестами, физикой грузов и сохранениями. Единственный программист в команде Coffeebreak. Проект получил специальную номинацию Ninsar.Games. [Обзор кода](https://github.com/Ivanaki/Paws-Parcels#inside-the-code)
 
 ## Пет-проекты для рутины
 
