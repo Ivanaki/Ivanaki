@@ -15,7 +15,7 @@ Backend development with **C#/.NET and Python**. Project experience spans REST A
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ivanaki/CU_Hack"><img src="https://raw.githubusercontent.com/Ivanaki/CU_Hack/main/docs/media/presentation-cover.png" alt="Honest Month — Telegram expense tracking prototype" width="100%"></a>
+<a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Honest Month Mini App demo showing how an 8,000 ₽ shared bill becomes 1,600 ₽ in personal spending" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/CU_Hack">Honest Month</a></h3>
 <p><b>Telegram bot &amp; Mini App · CU@Hack</b></p>
 <p>Expense tracking with statement imports, receipt recognition, voice input and a ledger that separates spending from transfers.</p>

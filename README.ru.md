@@ -15,7 +15,7 @@ Backend-разработка на **C#/.NET и Python**. Проектный оп
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ivanaki/CU_Hack"><img src="https://raw.githubusercontent.com/Ivanaki/CU_Hack/main/docs/media/presentation-cover.png" alt="Честный месяц — прототип сервиса учёта расходов в Telegram" width="100%"></a>
+<a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Демо Mini App «Честный месяц». Из общего счёта на 8 000 ₽ в личных расходах остаётся 1 600 ₽" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/CU_Hack">Честный месяц</a></h3>
 <p><b>Telegram-бот и Mini App · CU@Hack</b></p>
 <p>Учёт расходов с импортом выписок, распознаванием чеков и голосовым вводом. Учётная модель отделяет расходы от переводов между счетами.</p>
