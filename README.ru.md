@@ -33,6 +33,16 @@ Backend-разработка на **C#/.NET и Python**. Проектный оп
 <p><a href="https://github.com/Ivanaki/Paws-Parcels">Проект и геймплей</a> · <a href="https://github.com/Ivanaki/Paws-Parcels#inside-the-code">Обзор кода</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Демо «Рацион на неделю». Бюджет 4 000 ₽, ИИ-подбор и меню на пять дней" width="100%"></a>
+<h3><a href="https://github.com/Ivanaki/Ozon_fresh">Рацион на неделю · Ozon Fresh</a></h3>
+<p><b>Учебный full-stack прототип · ИИ-подбор блюд</b></p>
+<p>Собирает меню на пять дней с учётом бюджета и предпочтений. Сервер сверяет блюда с каталогом и проверяет доступность, итоговую стоимость и повторы.</p>
+<p><b>React · TypeScript · Node.js · Express · DeepSeek через Polza AI</b></p>
+<p><a href="https://191.101.210.166/">Открыть демо</a> · <a href="https://github.com/Ivanaki/Ozon_fresh#readme-ov-file">Проект и код</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/ozon-fresh-demo.gif">GIF крупнее</a></p>
+</td>
+</tr>
 </table>
 
 ## Образование

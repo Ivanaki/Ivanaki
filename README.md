@@ -33,6 +33,16 @@ Backend development with **C#/.NET and Python**. Project experience spans REST A
 <p><a href="https://github.com/Ivanaki/Paws-Parcels">Project &amp; gameplay</a> · <a href="https://github.com/Ivanaki/Paws-Parcels#inside-the-code">Code tour</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Weekly Meal Planner demo showing a 4,000 ₽ budget, AI meal planning and a five-day menu" width="100%"></a>
+<h3><a href="https://github.com/Ivanaki/Ozon_fresh">Weekly Meal Planner · Ozon Fresh</a></h3>
+<p><b>Full-stack prototype · AI meal planning</b></p>
+<p>Builds a five-day meal plan around a budget and dietary preferences. The server checks availability, total cost and duplicate dishes against the catalogue.</p>
+<p><b>React · TypeScript · Node.js · Express · DeepSeek via Polza AI</b></p>
+<p><a href="https://191.101.210.166/">Live demo</a> · <a href="https://github.com/Ivanaki/Ozon_fresh#readme-ov-file">Project &amp; code</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/ozon-fresh-demo.gif">Full-size GIF</a></p>
+</td>
+</tr>
 </table>
 
 ## Education
