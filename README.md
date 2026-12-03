@@ -14,7 +14,6 @@
 <a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Демо «Честный месяц» показывает, как из общего счёта на 8 000 ₽ выделяется личный расход" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/CU_Hack">Telegram бот для отслеживания финансов</a></h3>
 <p>Импортирует выписки, распознаёт чеки и отделяет траты от переводов между своими счетами.</p>
-<p><a href="https://t.me/ICEQ_cu_hackBot">Открыть бота</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Демо Ozon Fresh показывает выбор бюджета, пожелания и готовое меню на пять дней" width="100%"></a>
