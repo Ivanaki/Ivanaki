@@ -12,12 +12,12 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Демо «Честный месяц» показывает, как из общего счёта на 8 000 ₽ выделяется личный расход" width="100%"></a>
-<div><strong><a href="https://github.com/Ivanaki/CU_Hack">Telegram бот для отслеживания финансов</a></strong></div>
+<p><strong><a href="https://github.com/Ivanaki/CU_Hack">Telegram бот для отслеживания финансов</a></strong></p>
 <div>Импортирует выписки, распознаёт чеки и отделяет траты от переводов между своими счетами.</div>
 </td>
 <td width="50%" valign="top">
 <a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Демо Ozon Fresh показывает выбор бюджета, пожелания и готовое меню на пять дней" width="100%"></a>
-<div><strong><a href="https://github.com/Ivanaki/Ozon_fresh">ИИ подбор рациона для Ozon Fresh</a></strong></div>
+<p><strong><a href="https://github.com/Ivanaki/Ozon_fresh">ИИ подбор рациона для Ozon Fresh</a></strong></p>
 <div>Прототип подбирает готовые блюда на пять дней с учётом бюджета, калорийности и пищевых ограничений.</div>
 <div><a href="https://191.101.210.166/">Открыть демо</a></div>
 </td>
@@ -25,19 +25,19 @@
 <tr>
 <td width="50%" valign="top">
 <img src="assets/ourtown-overview.webp" alt="" width="100%">
-<div><strong>HR-платформа для геймификации процесса онбординга</strong></div>
+<p><strong>HR-платформа для геймификации процесса онбординга</strong></p>
 <div>Платформа, где новые сотрудники проходят адаптацию в компанию в игровом формате.</div>
 </td>
 <td width="50%" valign="top">
 <img src="assets/internship-survey-preview.webp" alt="Дашборд обратной связи на учебных данных. Видны изменения оценок и комментарии стажёра." width="100%">
-<div><strong>HR-платформа для автоматического отслеживания качества стажировок</strong></div>
+<p><strong>HR-платформа для автоматического отслеживания качества стажировок</strong></p>
 <div>Сопоставляет анкеты стажёров и наставников, находит расхождения и выгружает результаты в Excel с указанием ячеек-источников.</div>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
 <a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Геймплей Paws &amp; Parcels. Фургон едет по городу." width="42%"></a>
-<div><strong><a href="https://github.com/Ivanaki/Paws-Parcels">Paws &amp; Parcels</a></strong></div>
+<p><strong><a href="https://github.com/Ivanaki/Paws-Parcels">Paws &amp; Parcels</a></strong></p>
 <div>Кози симулятор доставки в мире животных. Управление машиной, доставка грузов и интересный сюжет.</div>
 </td>
 </tr>
