@@ -38,7 +38,7 @@
 <td colspan="2" align="center" valign="top">
 <a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Геймплей Paws &amp; Parcels. Фургон едет по городу." width="42%"></a>
 <h3><a href="https://github.com/Ivanaki/Paws-Parcels"> Paws &amp; Parcels</a></h3>
-<p>Кози симулятор доставки в мире животных. Управление машиной, доставка грузов и интересный сюжет<a href="https://github.com/Ivanaki/Paws-Parcels#inside-the-code">Обзор кода</a></p>
+<p>Кози симулятор доставки в мире животных. Управление машиной, доставка грузов и интересный сюжет.</p>
 </td>
 </tr>
 </table>
