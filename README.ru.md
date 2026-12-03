@@ -21,7 +21,7 @@ Backend-разработка на **C#/.NET и Python**. Проектный оп
 <p>Учёт расходов с импортом выписок, распознаванием чеков и голосовым вводом. Учётная модель отделяет расходы от переводов между счетами.</p>
 <p><b>Python · FastAPI · aiogram · SQLAlchemy · SQLite</b></p>
 <p><b>Роль:</b> участник команды.<br><b>Результат:</b> первое место; первоначальный рабочий прототип создан командой за шесть часов.</p>
-<p><a href="https://github.com/Ivanaki/CU_Hack">Проект и демо</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/app/service.py">Код backend</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/docs/API.md">API</a></p>
+<p><a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/honest-month-demo.gif">GIF крупнее</a> · <a href="https://github.com/Ivanaki/CU_Hack">Проект и демо</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/app/service.py">Код backend</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/docs/API.md">API</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Paws and Parcels — поездка на фургоне по городу" width="100%"></a>

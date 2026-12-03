@@ -21,7 +21,7 @@ Backend development with **C#/.NET and Python**. Project experience spans REST A
 <p>Expense tracking with statement imports, receipt recognition, voice input and a ledger that separates spending from transfers.</p>
 <p><b>Python · FastAPI · aiogram · SQLAlchemy · SQLite</b></p>
 <p><b>Role:</b> team member.<br><b>Result:</b> first place; initial working prototype built by the team in six hours.</p>
-<p><a href="https://github.com/Ivanaki/CU_Hack">Project &amp; demo</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/app/service.py">Backend code</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/docs/API.md">API</a></p>
+<p><a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/honest-month-demo.gif">Full-size GIF</a> · <a href="https://github.com/Ivanaki/CU_Hack">Project &amp; demo</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/app/service.py">Backend code</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/docs/API.md">API</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Paws and Parcels — delivery van gameplay" width="100%"></a>
