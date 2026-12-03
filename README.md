@@ -12,33 +12,33 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Демо «Честный месяц» показывает, как из общего счёта на 8 000 ₽ выделяется личный расход" width="100%"></a>
-<h3><a href="https://github.com/Ivanaki/CU_Hack">Telegram бот для отслеживания финансов</a></h3>
-<p>Импортирует выписки, распознаёт чеки и отделяет траты от переводов между своими счетами.</p>
+<div><strong><a href="https://github.com/Ivanaki/CU_Hack">Telegram бот для отслеживания финансов</a></strong></div>
+<div>Импортирует выписки, распознаёт чеки и отделяет траты от переводов между своими счетами.</div>
 </td>
 <td width="50%" valign="top">
 <a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Демо Ozon Fresh показывает выбор бюджета, пожелания и готовое меню на пять дней" width="100%"></a>
-<h3><a href="https://github.com/Ivanaki/Ozon_fresh">ИИ подбор рациона для Ozon Fresh</a></h3>
-<p>Прототип подбирает готовые блюда на пять дней с учётом бюджета, калорийности и пищевых ограничений.</p>
-<p><a href="https://191.101.210.166/">Открыть демо</a></p>
+<div><strong><a href="https://github.com/Ivanaki/Ozon_fresh">ИИ подбор рациона для Ozon Fresh</a></strong></div>
+<div>Прототип подбирает готовые блюда на пять дней с учётом бюджета, калорийности и пищевых ограничений.</div>
+<div><a href="https://191.101.210.166/">Открыть демо</a></div>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/ourtown-overview.webp" alt="" width="100%">
-<h3>HR-платформа для геймификации процесса онбординга</h3>
-<p>Платформа, где новые сотрудники проходят адаптацию в компанию в игровом формате.</p>
+<div><strong>HR-платформа для геймификации процесса онбординга</strong></div>
+<div>Платформа, где новые сотрудники проходят адаптацию в компанию в игровом формате.</div>
 </td>
 <td width="50%" valign="top">
 <img src="assets/internship-survey-preview.webp" alt="Дашборд обратной связи на учебных данных. Видны изменения оценок и комментарии стажёра." width="100%">
-<h3>HR-платформа для автоматического отслеживания качества стажировок</h3>
-<p>Сопоставляет анкеты стажёров и наставников, находит расхождения и выгружает результаты в Excel с указанием ячеек-источников.</p>
+<div><strong>HR-платформа для автоматического отслеживания качества стажировок</strong></div>
+<div>Сопоставляет анкеты стажёров и наставников, находит расхождения и выгружает результаты в Excel с указанием ячеек-источников.</div>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center" valign="top">
 <a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Геймплей Paws &amp; Parcels. Фургон едет по городу." width="42%"></a>
-<h3><a href="https://github.com/Ivanaki/Paws-Parcels"> Paws &amp; Parcels</a></h3>
-<p>Кози симулятор доставки в мире животных. Управление машиной, доставка грузов и интересный сюжет.</p>
+<div><strong><a href="https://github.com/Ivanaki/Paws-Parcels">Paws &amp; Parcels</a></strong></div>
+<div>Кози симулятор доставки в мире животных. Управление машиной, доставка грузов и интересный сюжет.</div>
 </td>
 </tr>
 </table>
