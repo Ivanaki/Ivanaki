@@ -6,7 +6,7 @@ I build web apps, APIs and Telegram bots. My projects include expense tracking, 
 
 [Telegram](https://t.me/ivanaki) · [Résumé (PDF)](https://ivanaki.github.io/cv/resume-en.pdf) · [Русский](https://github.com/Ivanaki)
 
-## Selected projects
+## Projects
 
 <table role="presentation">
 <tr>
