@@ -1,68 +1,81 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Vyacheslav Samuilenko — Backend Developer · C# / .NET · Python" width="100%">
-</p>
+# Vyacheslav Samuilenko
 
-<p align="center">
-  <b>English</b> · <a href="README.ru.md">Русский</a> &nbsp; | &nbsp;
-  <a href="https://ivanaki.github.io/cv/resume-en.pdf">Résumé · PDF</a> &nbsp; | &nbsp;
-  <a href="#selected-projects">Projects</a> · <a href="#education">Education</a> · <a href="#technical-skills">Skills</a>
-</p>
+**Full-stack developer · C# · Python · TypeScript**
 
-Backend development with **C#/.NET and Python**. Project experience spans REST APIs, relational databases, Telegram integrations and application architecture, alongside Unity gameplay systems.
+I build web apps, APIs and Telegram bots. My projects include expense tracking, meal planning and survey analysis. I also write small tools that take repetitive work out of my day.
+
+[Telegram](https://t.me/ivanaki) · [Résumé (PDF)](https://ivanaki.github.io/cv/resume-en.pdf) · [Русский](README.ru.md)
 
 ## Selected projects
 
-<table>
+<table role="presentation">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Honest Month Mini App demo showing how an 8,000 ₽ shared bill becomes 1,600 ₽ in personal spending" width="100%"></a>
+<a href="https://github.com/Ivanaki/CU_Hack"><img src="assets/honest-month-demo.gif" alt="Honest Month demo splitting an 8,000 ₽ bill into shared and personal expenses" width="100%"></a>
 <h3><a href="https://github.com/Ivanaki/CU_Hack">Honest Month</a></h3>
-<p><b>Telegram bot &amp; Mini App · CU@Hack</b></p>
-<p>Expense tracking with statement imports, receipt recognition, voice input and a ledger that separates spending from transfers.</p>
-<p><b>Python · FastAPI · aiogram · SQLAlchemy · SQLite</b></p>
-<p><b>Role:</b> team member.<br><b>Result:</b> first place; initial working prototype built by the team in six hours.</p>
-<p><a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/honest-month-demo.gif">Full-size GIF</a> · <a href="https://github.com/Ivanaki/CU_Hack">Project &amp; demo</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/app/service.py">Backend code</a> · <a href="https://github.com/Ivanaki/CU_Hack/blob/main/docs/API.md">API</a></p>
+<p>Telegram bot and Mini App for personal finance. Imports bank statements, reads receipts and separates expenses from transfers between accounts.</p>
+<p><strong>1st place at CU@Hack · team prototype in six hours</strong></p>
+<p><code>Python</code> <code>FastAPI</code> <code>aiogram</code> <code>SQLAlchemy</code></p>
+<p><a href="https://t.me/ICEQ_cu_hackBot">Open Telegram bot</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/honest-month-demo.gif">Full-size GIF</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Ivanaki/Paws-Parcels"><img src="https://raw.githubusercontent.com/Ivanaki/Paws-Parcels/main/docs/media/driving.webp" alt="Paws and Parcels — delivery van gameplay" width="100%"></a>
-<h3><a href="https://github.com/Ivanaki/Paws-Parcels">Paws&amp;Parcels</a></h3>
-<p><b>3D delivery adventure · NTO</b></p>
-<p>Complete MVP with quests, cargo handling, vehicle physics and save/load systems. Service-based architecture and reactive UI.</p>
-<p><b>C# · Unity · Zenject · MVVM · R3</b></p>
-<p><b>Role:</b> sole programmer, team Coffeebreak.<br><b>Result:</b> special nomination from Ninsar.Games and an internship invitation.</p>
-<p><a href="https://github.com/Ivanaki/Paws-Parcels">Project &amp; gameplay</a> · <a href="https://github.com/Ivanaki/Paws-Parcels#inside-the-code">Code tour</a></p>
+<a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Ozon Fresh demo showing budget selection, meal preferences and a five-day menu" width="100%"></a>
+<h3><a href="https://github.com/Ivanaki/Ozon_fresh">Weekly Meal Planner · Ozon Fresh</a></h3>
+<p>Prototype that builds a five-day menu around a budget, a calorie target and dietary preferences. The server validates the menu against the catalogue.</p>
+<p><strong><a href="https://github.com/Ivanaki/Ozon_fresh/blob/main/AGENTS.md#контрольный-прогон-24-ноября-2026">2.11 s</a> median to first meal card</strong></p>
+<p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Zod</code> <code>DeepSeek</code></p>
+<p><a href="https://191.101.210.166/">Live demo</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/ozon-fresh-demo.gif">Full-size GIF</a></p>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://191.101.210.166/"><img src="assets/ozon-fresh-demo.gif" alt="Weekly Meal Planner demo showing a 4,000 ₽ budget, AI meal planning and a five-day menu" width="100%"></a>
-<h3><a href="https://github.com/Ivanaki/Ozon_fresh">Weekly Meal Planner · Ozon Fresh</a></h3>
-<p><b>Full-stack prototype · AI meal planning</b></p>
-<p>Builds a five-day meal plan around a budget and dietary preferences. The server checks availability, total cost and duplicate dishes against the catalogue.</p>
-<p><b>React · TypeScript · Node.js · Express · DeepSeek via Polza AI</b></p>
-<p><a href="https://191.101.210.166/">Live demo</a> · <a href="https://github.com/Ivanaki/Ozon_fresh#readme-ov-file">Project &amp; code</a> · <a href="https://raw.githubusercontent.com/Ivanaki/Ivanaki/main/assets/ozon-fresh-demo.gif">Full-size GIF</a></p>
+<td width="50%" valign="top">
+<img src="assets/ourtown-overview.webp" alt="OurTown architecture. Employees start a Unity WebGL game in React and progress is saved through ASP.NET Core to PostgreSQL." width="100%">
+<h3>OurTown · onboarding through a game</h3>
+<p>Employee onboarding platform. A Unity WebGL game runs inside the web app, with role-based access and progress saved on the server.</p>
+<p><strong>Kanpeki Consulting, UAE · delivered and accepted by the client</strong></p>
+<p><code>Unity</code> <code>C#</code> <code>React</code> <code>ASP.NET Core</code> <code>PostgreSQL</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/internship-survey-preview.webp" alt="Internship survey dashboard showing feedback over time and the comments behind a flagged change, with synthetic data" width="100%">
+<h3>Internship feedback dashboard</h3>
+<p>Compares feedback from interns and their mentors, flags discrepancies and exports findings to Excel with references to the source cells.</p>
+<p><strong>Finalist at the MGTS Code of the City hackathon</strong></p>
+<p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>openpyxl</code></p>
 </td>
 </tr>
 </table>
 
-## Education
+**[Paws &amp; Parcels](https://github.com/Ivanaki/Paws-Parcels)** · 3D delivery game with quests, cargo physics and save/load. Sole programmer on team Coffeebreak. The project received a special nomination from Ninsar.Games. [Code tour](https://github.com/Ivanaki/Paws-Parcels#inside-the-code)
 
-**Central University · 2026–2030 (expected)**  
-Bachelor's degree in **Mathematics and Computer Science**, 02.03.01 · In progress
+## Tools for everyday work
 
-- **Programme:** [Software Development](https://cu.ru/bachelor/development).
-- **Professional focus:** backend development.
-- **Core curriculum:** programming, mathematical analysis, linear algebra, algorithms and data structures, databases, computer networks and software engineering.
+<table role="presentation">
+<tr>
+<td width="50%" valign="top"><strong>Translate in Place</strong><br>Translates selected text from a PDF in the same tab.</td>
+<td width="50%" valign="top"><strong>Yandex Calendar+</strong><br>Imports <code>.ics</code> files and rolls unfinished tasks forward.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><strong>Air</strong><br>Records scheduled Kontur.Talk meetings and saves them as MP4.</td>
+<td width="50%" valign="top"><strong>Chrome side panel</strong><br>Ask about an open PDF in ChatGPT or Google AI Mode.</td>
+</tr>
+</table>
 
-## Technical skills
+## Achievements and education
 
-| Category | Technologies |
-| --- | --- |
-| Programming languages | C#, Python |
-| Backend & integrations | ASP.NET Core, FastAPI, REST APIs, aiogram |
-| Databases & ORM | PostgreSQL, SQLite, Entity Framework Core, SQLAlchemy |
-| Architecture | Service separation, dependency injection, MVVM |
-| Game development | Unity, Zenject, R3 |
-| Tools & verification | Git, GitHub, Docker Compose, pytest |
+<table role="presentation">
+<tr>
+<td width="33%" valign="top"><h3>NTO · VR</h3>Team gold in 2025 and 2026. Won solo in 2025 and placed in 2026.</td>
+<td width="33%" valign="top"><h3>7 of 20+</h3>Hackathons with a prize.</td>
+<td width="33%" valign="top"><h3>CU</h3>2026–2030<br>BSc student</td>
+</tr>
+</table>
 
-<p align="center"><a href="https://ivanaki.github.io/cv/resume-en.pdf"><b>Full résumé · English PDF</b></a> · <a href="https://ivanaki.github.io/cv/resume-ru.pdf">Резюме на русском · PDF</a></p>
+I study Mathematics and Computer Science at Central University in the [Software Development programme](https://cu.ru/bachelor/development).
+
+## Stack
+
+**Languages** · C#, Python, TypeScript, JavaScript<br>
+**Client** · React, Vite, Unity<br>
+**Server** · ASP.NET Core, FastAPI, Node.js, Express, aiogram<br>
+**Data** · PostgreSQL, SQLite, Entity Framework Core, SQLAlchemy<br>
+**Integrations and tools** · Telegram Bot API, Mini Apps, DeepSeek, Git, Docker Compose, GitHub Actions, pytest, Playwright
